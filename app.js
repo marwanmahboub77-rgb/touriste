@@ -1,3 +1,4 @@
+
 const CITIES = [
     {
         id: 'tangier',
@@ -9,9 +10,9 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Cape_Spartel_lighthouse_Morocco.jpg/800px-Cape_Spartel_lighthouse_Morocco.jpg', caption: 'رأس سبارتل — طنجة' }
         ],
         i18n: {
-            ar: { name: 'طنجة', region: 'طنجة تطوان الحسيمة', atmosphere: 'جو بحري حيوي يلتقي فيه المتوسط بالأطلسي مع كورنيش نشط ومدينة عتيقة.', landmarks: ['كورنيش طنجة والواجهة البحرية', 'القصبة والمدينة العتيقة', 'منارة رأس سبارتل والمطلات البحرية'], tip: 'مناسبة للمشي البحري؛ يُستحسن أخذ سترة خفيفة مساءً.' },
-            fr: { name: 'Tanger', region: 'Tanger-Tétouan-Al Hoceïma', atmosphere: 'Ambiance côtière animée entre Méditerranée et Atlantique.', landmarks: ['Corniche et front de mer', 'La Kasbah et la médina', 'Phare du Cap Spartel'], tip: 'Idéale pour les balades ; prévoyez une veste légère le soir.' },
-            en: { name: 'Tangier', region: 'Tangier-Tetouan-Al Hoceima', atmosphere: 'Lively coastal setting where the Mediterranean meets the Atlantic.', landmarks: ['Tangier Corniche & Waterfront', 'The Kasbah & Old Medina', 'Cape Spartel Lighthouse'], tip: 'Great for coastal walks; bring a light layer for evenings.' }
+            ar: { name: 'طنجة', region: 'طنجة تطوان الحسيمة', atmosphere: 'جو بحري مفعم بالحياة عند التقاء البحر الأبيض المتوسط بالمحيط الأطلسي، مع إطلالات مفتوحة وكورنيش حيوي وأزقة تاريخية.', landmarks: ['كورنيش طنجة والواجهة البحرية', 'القصبة والمدينة العتيقة', 'رأس سبارتل والمغارات الساحلية'], tip: 'مناسبة للتمشي البحري والغروب؛ يُستحسن أخذ سترة خفيفة مساءً.' },
+            fr: { name: 'Tanger', region: 'Tanger-Tétouan-Al Hoceïma', atmosphere: 'Ambiance maritime vivante où se rencontrent Méditerranée et Atlantique, entre corniche animée et ruelles historiques.', landmarks: ['Corniche et front de mer', 'La Kasbah et la médina', 'Cap Spartel et grottes côtières'], tip: 'Idéale pour les balades en bord de mer ; prévoyez une veste légère le soir.' },
+            en: { name: 'Tangier', region: 'Tangier-Tetouan-Al Hoceima', atmosphere: 'Vibrant coastal mood where the Mediterranean meets the Atlantic, pairing lively waterfronts with historic quarters.', landmarks: ['Tangier Corniche & Waterfront', 'The Kasbah & Old Medina', 'Cape Spartel & Coastal Caves'], tip: 'Great for seaside walks and sunsets; bring a light layer for breezy evenings.' }
         }
     },
     {
@@ -24,9 +25,9 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Place_Hassan_II_Tetouan.jpg/800px-Place_Hassan_II_Tetouan.jpg', caption: 'ساحة الحسن الثاني — تطوان' }
         ],
         i18n: {
-            ar: { name: 'تطوان', region: 'طنجة تطوان الحسيمة', atmosphere: 'جو هادئ بين سفح جبل درسة والقرب من الساحل المتوسطي مع طابع معماري مميز.', landmarks: ['المدينة العتيقة بتطوان', 'ساحة الحسن الثاني والفضاءات المركزية', 'السواحل القريبة مثل مرتيل والمضيق'], tip: 'مناسبة للتجوال في المدينة العتيقة وقربها من الشواطئ الشمالية.' },
-            fr: { name: 'Tétouan', region: 'Tanger-Tétouan-Al Hoceïma', atmosphere: 'Ambiance paisible au pied du Jbel Dersa et près de la Méditerranée.', landmarks: ['Médina de Tétouan', 'Place Hassan II', 'Littoral voisin (Martil, M’diq)'], tip: 'Agréable pour découvrir la médina et le littoral nord.' },
-            en: { name: 'Tetouan', region: 'Tangier-Tetouan-Al Hoceima', atmosphere: 'Calm setting near the Rif foothills and Mediterranean coast.', landmarks: ['Old Medina of Tetouan', 'Hassan II Square', 'Nearby Northern Beaches'], tip: 'Pleasant for strolling the medina and visiting nearby coasts.' }
+            ar: { name: 'تطوان', region: 'طنجة تطوان الحسيمة', atmosphere: 'أجواء هادئة ومميزة تحت سفح جبل درسة وبالقرب من الساحل المتوسطي، مع عمارة بيضاء وساحات واسعة.', landmarks: ['المدينة العتيقة بتطوان', 'ساحة الحسن الثاني والفضاءات المركزية', 'السواحل المجاورة (مرتيل والمضيق)'], tip: 'مناسبة لاكتشاف التراث المعماري والجمع بين المدينة والسواحل الشمالية.' },
+            fr: { name: 'Tétouan', region: 'Tanger-Tétouan-Al Hoceïma', atmosphere: 'Atmosphère paisible au pied du Jbel Dersa et près de la Méditerranée, aux façades claires.', landmarks: ['Médina de Tétouan', 'Place Hassan II', 'Littoral voisin (Martil, M’diq)'], tip: 'Parfaite pour flâner dans la médina et rejoindre les plages du nord.' },
+            en: { name: 'Tetouan', region: 'Tangier-Tetouan-Al Hoceima', atmosphere: 'Calm, distinctive setting below Jbel Dersa near the Mediterranean with bright architecture.', landmarks: ['Old Medina of Tetouan', 'Hassan II Square', 'Nearby Northern Beaches (Martil, M’diq)'], tip: 'Ideal for exploring historic alleys and pairing city walks with northern beaches.' }
         }
     },
     {
@@ -39,9 +40,24 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Outa_el_Hammam_square%2C_Chefchaouen.jpg/800px-Outa_el_Hammam_square%2C_Chefchaouen.jpg', caption: 'ساحة وطاء الحمام' }
         ],
         i18n: {
-            ar: { name: 'شفشاون', region: 'طنجة تطوان الحسيمة', atmosphere: 'جو جبلي هادئ وسط جبال الريف تشتهر فيه الأزقة باللون الأزرق.', landmarks: ['أزقة المدينة الزرقاء', 'ساحة وطاء الحمام', 'المسالك الجبلية القريبة'], tip: 'اختر حذاءً مريحاً بسبب الأزقة المائلة والسلالم.' },
-            fr: { name: 'Chefchaouen', region: 'Tanger-Tétouan-Al Hoceïma', atmosphere: 'Atmosphère montagnarde calme dans le Rif avec ses ruelles bleues.', landmarks: ['Ruelles bleues de la médina', 'Place Outa el Hammam', 'Sentiers naturels proches'], tip: 'Prévoyez de bonnes chaussures pour les ruelles en pente.' },
-            en: { name: 'Chefchaouen', region: 'Tangier-Tetouan-Al Hoceïma', atmosphere: 'Calm mountain mood in the Rif range known for blue-washed lanes.', landmarks: ['Blue-washed Medina Alleys', 'Outa el Hammam Square', 'Nearby Mountain Trails'], tip: 'Wear comfortable walking shoes for sloped streets and steps.' }
+            ar: { name: 'شفشاون', region: 'طنجة تطوان الحسيمة', atmosphere: 'جو جبلي هادئ وسط جبال الريف تكتسي فيه الأزقة والدرجات درجات الأزرق مع هواء منعش.', landmarks: ['أزقة المدينة الزرقاء', 'ساحة وطاء الحمام والقصبة', 'المسالك والينابيع الجبلية القريبة'], tip: 'الأحذية المريحة أساسية بسبب المنحدرات والسلالم؛ الصباح الباكر هادئ جداً.' },
+            fr: { name: 'Chefchaouen', region: 'Tanger-Tétouan-Al Hoceïma', atmosphere: 'Ambiance montagnarde apaisée dans le Rif, célèbre pour ses ruelles bleues et son air pur.', landmarks: ['Ruelles bleues de la médina', 'Place Outa el Hammam et Kasbah', 'Sentiers et sources de montagne'], tip: 'Prévoyez des chaussures confortables pour les pentes ; le matin est très paisible.' },
+            en: { name: 'Chefchaouen', region: 'Tangier-Tetouan-Al Hoceima', atmosphere: 'Tranquil Rif mountain setting famed for blue-washed lanes and fresh highland air.', landmarks: ['Blue-washed Medina Alleys', 'Outa el Hammam Square & Kasbah', 'Nearby Mountain Trails & Springs'], tip: 'Comfortable walking shoes are essential for steps and slopes; mornings are serene.' }
+        }
+    },
+    {
+        id: 'alhoceima',
+        lat: 35.2517, lon: -3.9372,
+        seasonalTemp: '19°C',
+        seasonalDesc: { ar: 'ساحل متوسطي مشرق (تقدير موسمي)', fr: 'Littoral méditerranéen lumineux (estimation saisonnière)', en: 'Bright Mediterranean coast (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Al_Hoceima_bay.jpg/800px-Al_Hoceima_bay.jpg', caption: 'خليج الحسيمة' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Quemado_beach_Al_Hoceima.jpg/800px-Quemado_beach_Al_Hoceima.jpg', caption: 'شاطئ كيمادو — الحسيمة' }
+        ],
+        i18n: {
+            ar: { name: 'الحسيمة', region: 'طنجة تطوان الحسيمة', atmosphere: 'جو بحري متوسطي خلاب يجمع بين الخلجان الصخرية والرمال والمرتفعات المطلة على البحر.', landmarks: ['خليج الحسيمة وشاطئ كيمادو', 'المطلات الساحلية والمرسى', 'المتنزهات والخلجان القريبة'], tip: 'مناسبة لمحبي الطبيعة الساحلية والهدوء؛ احرص على حماية نفسك من الشمس.' },
+            fr: { name: 'Al Hoceïma', region: 'Tanger-Tétouan-Al Hoceïma', atmosphere: 'Cadre méditerranéen remarquable mêlant criques, plages et belvédères sur la mer.', landmarks: ['Baie d’Al Hoceïma et plage Quemado', 'Belvédères côtiers et port', 'Criques et espaces naturels'], tip: 'Idéale pour les paysages côtiers et le calme ; prévoyez une protection solaire.' },
+            en: { name: 'Al Hoceima', region: 'Tangier-Tetouan-Al Hoceima', atmosphere: 'Scenic Mediterranean bay combining coves, beaches, and coastal viewpoints.', landmarks: ['Al Hoceima Bay & Quemado Beach', 'Coastal Overlooks & Marina', 'Nearby Coves & Natural Spots'], tip: 'Great for coastal scenery and relaxed stays; bring sun protection.' }
         }
     },
     {
@@ -54,9 +70,9 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Hassan_Tower_Rabat.jpg/800px-Hassan_Tower_Rabat.jpg', caption: 'صومعة حسان — الرباط' }
         ],
         i18n: {
-            ar: { name: 'الرباط', region: 'الرباط سلا القنيطرة', atmosphere: 'جو منظم وهادئ يجمع بين النسيم الأطلسي ومصب أبي رقراق والمعالم التاريخية.', landmarks: ['قصبة الوداية', 'صومعة حسان وضريح محمد الخامس', 'كورنيش أبي رقراق'], tip: 'مناسبة جداً للمشي والزيارات الثقافية صباحاً.' },
-            fr: { name: 'Rabat', region: 'Rabat-Salé-Kénitra', atmosphere: 'Cadre serein alliant brise atlantique, Bouregreg et monuments historiques.', landmarks: ['Kasbah des Oudayas', 'Tour Hassan et Mausolée', 'Corniche du Bouregreg'], tip: 'Idéale à pied ; privilégiez le matin pour la Kasbah.' },
-            en: { name: 'Rabat', region: 'Rabat-Sale-Kenitra', atmosphere: 'Composed setting blending Atlantic breezes, the Bouregreg riverfront, and heritage sites.', landmarks: ['Kasbah of the Udayas', 'Hassan Tower & Mausoleum', 'Bouregreg Riverfront'], tip: 'Easy to explore on foot; mornings are calm around the kasbah.' }
+            ar: { name: 'الرباط', region: 'الرباط سلا القنيطرة', atmosphere: 'جو متوازن وهادئ يجمع بين النسيم الأطلسي، مصب أبي رقراق، والفضاءات التاريخية والحدائق.', landmarks: ['قصبة الوداية والحدائق الأندلسية', 'صومعة حسان وضريح محمد الخامس', 'كورنيش أبي رقراق والواجهة البحرية'], tip: 'مدينة مريحة للمشي والتنقل؛ الصباح مناسب جداً للقصبة والمآثر.' },
+            fr: { name: 'Rabat', region: 'Rabat-Salé-Kénitra', atmosphere: 'Cadre apaisé mêlant brise atlantique, estuaire du Bouregreg et sites historiques.', landmarks: ['Kasbah des Oudayas et jardins', 'Tour Hassan et Mausolée', 'Corniche et rives du Bouregreg'], tip: 'Agréable à pied ; privilégiez le matin pour la Kasbah et les monuments.' },
+            en: { name: 'Rabat', region: 'Rabat-Sale-Kenitra', atmosphere: 'Balanced, calm setting blending Atlantic breezes, the Bouregreg estuary, and historic sites.', landmarks: ['Kasbah of the Udayas & Gardens', 'Hassan Tower & Mausoleum', 'Bouregreg Riverfront & Coast'], tip: 'Walkable and relaxed; morning hours are ideal for the kasbah and monuments.' }
         }
     },
     {
@@ -69,9 +85,24 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Casablanca_Corniche.jpg/800px-Casablanca_Corniche.jpg', caption: 'كورنيش الدار البيضاء' }
         ],
         i18n: {
-            ar: { name: 'الدار البيضاء', region: 'الدار البيضاء سطات', atmosphere: 'حركية حضرية كبرى على الساحل الأطلسي تجمع بين الأحياء الحديثة والتراث المعماري.', landmarks: ['مسجد الحسن الثاني المطل على المحيط', 'الكورنيش والواجهة البحرية', 'الأحياء التاريخية والحديثة'], tip: 'مدينة واسعة؛ خطط لتنقلاتك مسبقاً حسب المسافات بين الأحياء.' },
-            fr: { name: 'Casablanca', region: 'Casablanca-Settat', atmosphere: 'Grande métropole atlantique mêlant dynamisme urbain et patrimoine architectural.', landmarks: ['Mosquée Hassan II sur l’océan', 'Corniche et littoral', 'Quartiers historiques et modernes'], tip: 'Ville étendue ; anticipez vos trajets entre les quartiers.' },
-            en: { name: 'Casablanca', region: 'Casablanca-Settat', atmosphere: 'Major Atlantic metropolis blending urban energy with architectural landmarks.', landmarks: ['Hassan II Mosque by the Ocean', 'Coastal Corniche', 'Historic & Modern Districts'], tip: 'Spread out across districts; plan transit times ahead.' }
+            ar: { name: 'الدار البيضاء', region: 'الدار البيضاء سطات', atmosphere: 'حركية حضرية كبرى على المحيط الأطلسي تجمع بين الأحياء الحديثة، الواجهة البحرية، والتراث المعماري.', landmarks: ['مسجد الحسن الثاني المطل على الأطلسي', 'الكورنيش والواجهة البحرية', 'الأحياء التاريخية والحديثة'], tip: 'مدينة واسعة؛ نظم تنقلاتك مسبقاً حسب المسافات وأوقات الذروة.' },
+            fr: { name: 'Casablanca', region: 'Casablanca-Settat', atmosphere: 'Grande ville atlantique alliant dynamisme urbain, front de mer et patrimoine.', landmarks: ['Mosquée Hassan II face à l’océan', 'Corniche et littoral', 'Quartiers historiques et modernes'], tip: 'Ville étendue ; planifiez vos déplacements selon les distances et heures de pointe.' },
+            en: { name: 'Casablanca', region: 'Casablanca-Settat', atmosphere: 'Bustling Atlantic city combining modern districts, oceanfront promenades, and heritage.', landmarks: ['Hassan II Mosque by the Ocean', 'Coastal Corniche', 'Historic & Modern Districts'], tip: 'Spread out across districts; plan transit times around distances and peak hours.' }
+        }
+    },
+    {
+        id: 'eljadida',
+        lat: 33.2316, lon: -8.5007,
+        seasonalTemp: '19°C',
+        seasonalDesc: { ar: 'نسيم أطلسي لطيف (تقدير موسمي)', fr: 'Brise atlantique douce (estimation saisonnière)', en: 'Gentle Atlantic breeze (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Portuguese_Cistern_El_Jadida.jpg/800px-Portuguese_Cistern_El_Jadida.jpg', caption: 'الصهريج البرتغالي — الجديدة' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Mazagan_ramparts_El_Jadida.jpg/800px-Mazagan_ramparts_El_Jadida.jpg', caption: 'أسوار الجديدة الساحلية' }
+        ],
+        i18n: {
+            ar: { name: 'الجديدة وأزمور', region: 'الدار البيضاء سطات', atmosphere: 'جو ساحلي هادئ يجمع بين الأسوار البحرية والذاكرة التاريخية على الساحل الأطلسي.', landmarks: ['الحي التاريخي والأسوار الساحلية بالجديدة', 'الصهريج التاريخي', 'مدينة أزمور المجاورة على نهر أم الربيع'], tip: 'مناسبة لرحلة يومية هادئة تجمع بين التاريخ والنسيم البحري.' },
+            fr: { name: 'El Jadida & Azemmour', region: 'Casablanca-Settat', atmosphere: 'Ambiance côtière paisible mêlant remparts maritimes et histoire atlantique.', landmarks: ['Quartier historique et remparts d’El Jadida', 'Citerne historique', 'Azemmour près de l’Oum Er-Rbia'], tip: 'Idéale pour une escapade mêlant patrimoine et brise océanique.' },
+            en: { name: 'El Jadida & Azemmour', region: 'Casablanca-Settat', atmosphere: 'Relaxed coastal mood blending sea ramparts and Atlantic heritage.', landmarks: ['Historic Quarter & Sea Ramparts', 'Historic Cistern', 'Nearby Azemmour by Oum Er-Rbia'], tip: 'Great for a calm day trip pairing coastal air with historic sites.' }
         }
     },
     {
@@ -81,12 +112,12 @@ const CITIES = [
         seasonalDesc: { ar: 'جو قاري معتدل (تقدير موسمي)', fr: 'Climat continental doux (estimation saisonnière)', en: 'Mild inland climate (seasonal estimate)' },
         photos: [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bab_Bou_Jeloud%2C_Fes.jpg/800px-Bab_Bou_Jeloud%2C_Fes.jpg', caption: 'باب بوجلود — فاس' },
-            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Chouara_Tannery_Fes.jpg/800px-Chouara_Tannery_Fes.jpg', caption: 'دباغة الجلود — فاس' }
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Chouara_Tannery_Fes.jpg/800px-Chouara_Tannery_Fes.jpg', caption: 'دباغة الجلود التقليدية — فاس' }
         ],
         i18n: {
-            ar: { name: 'فاس', region: 'فاس مكناس', atmosphere: 'أجواء تراثية عريقة داخل المدينة العتيقة مع حركية حرفية وصناعات تقليدية.', landmarks: ['فاس البالي وباب بوجلود', 'المدارس والأسواق الحرفية', 'دباغة الجلود التقليدية'], tip: 'المدينة العتيقة متشابكة؛ حدد نقاط التقاء واضحة أثناء التجوال.' },
-            fr: { name: 'Fès', region: 'Fès-Meknès', atmosphere: 'Ambiance patrimoniale dans une médina historique riche en artisanat.', landmarks: ['Fès el-Bali et Bab Bou Jeloud', 'Médersas et souks artisanaux', 'Tanneries traditionnelles'], tip: 'La médina est dense ; repérez les entrées principales.' },
-            en: { name: 'Fes', region: 'Fes-Meknes', atmosphere: 'Heritage atmosphere inside a historic medina known for traditional crafts.', landmarks: ['Fes el-Bali & Bab Bou Jeloud', 'Madrasas & Craft Souks', 'Traditional Leather Tanneries'], tip: 'The old medina has winding alleys; note main gates.' }
+            ar: { name: 'فاس', region: 'فاس مكناس', atmosphere: 'أجواء تراثية عريقة داخل المدينة العتيقة مع أزقة ضيقة وحرف يدوية تقليدية وعمارة تاريخية.', landmarks: ['فاس البالي وباب بوجلود', 'المدارس والأسواق الحرفية', 'دباغة الجلود التقليدية'], tip: 'المدينة العتيقة متشابكة؛ حدد نقاط التقاء واضحة قبل الدخول في الأزقة.' },
+            fr: { name: 'Fès', region: 'Fès-Meknès', atmosphere: 'Atmosphère patrimoniale profonde dans une médina historique riche en métiers d’art.', landmarks: ['Fès el-Bali et Bab Bou Jeloud', 'Médersas et souks artisanaux', 'Tanneries traditionnelles'], tip: 'La médina est dense ; repérez les portes principales avant d’explorer.' },
+            en: { name: 'Fes', region: 'Fes-Meknes', atmosphere: 'Deep heritage atmosphere inside a historic medina renowned for traditional crafts.', landmarks: ['Fes el-Bali & Bab Bou Jeloud', 'Madrasas & Craft Souks', 'Traditional Leather Tanneries'], tip: 'The old medina has winding lanes; note key gates before heading in.' }
         }
     },
     {
@@ -99,9 +130,39 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Heri_es-Souani_Meknes.jpg/800px-Heri_es-Souani_Meknes.jpg', caption: 'هري السواني — مكناس' }
         ],
         i18n: {
-            ar: { name: 'مكناس', region: 'فاس مكناس', atmosphere: 'طابع تاريخي هادئ نسبياً مع أبواب أثرية وساحات واسعة وامتداد فلاحي محيط.', landmarks: ['باب المنصور وساحة الهديم', 'هري السواني والأسوار التاريخية', 'المدينة العتيقة بمكناس'], tip: 'مناسبة لرحلة يومية مريحة أو جولة تاريخية هادئة.' },
-            fr: { name: 'Meknès', region: 'Fès-Meknès', atmosphere: 'Atmosphère historique apaisée avec monuments et grandes places.', landmarks: ['Bab Mansour et place El Hedim', 'Heri es-Souani et remparts', 'Médina de Meknès'], tip: 'Idéale pour une visite historique paisible.' },
-            en: { name: 'Meknes', region: 'Fes-Meknes', atmosphere: 'Unrushed historic character with monumental gates and open squares.', landmarks: ['Bab Mansour & El Hedim Square', 'Heri es-Souani & City Walls', 'Meknes Old Medina'], tip: 'Great for a relaxed historical visit.' }
+            ar: { name: 'مكناس', region: 'فاس مكناس', atmosphere: 'طابع تاريخي هادئ نسبياً يبرز في أبوابه الضخمة وساحاته المفتوحة وامتداده الفلاحي.', landmarks: ['باب المنصور وساحة الهديم', 'هري السواني والأسوار التاريخية', 'المدينة العتيقة بمكناس'], tip: 'مناسبة لجولة تاريخية هادئة؛ يسهل ربطها بزيارة فاس أو المواقع المجاورة.' },
+            fr: { name: 'Meknès', region: 'Fès-Meknès', atmosphere: 'Atmosphère historique apaisée marquée par des portes monumentales et grandes places.', landmarks: ['Bab Mansour et place El Hedim', 'Heri es-Souani et remparts', 'Médina de Meknès'], tip: 'Idéale pour une visite historique tranquille à proximité de Fès.' },
+            en: { name: 'Meknes', region: 'Fes-Meknes', atmosphere: 'Unrushed historic mood highlighted by grand gates, open squares, and surrounding plains.', landmarks: ['Bab Mansour & El Hedim Square', 'Heri es-Souani & Historic Walls', 'Meknes Old Medina'], tip: 'Great for a calm heritage visit near Fes.' }
+        }
+    },
+    {
+        id: 'ifrane',
+        lat: 33.5228, lon: -5.1106,
+        seasonalTemp: '13°C',
+        seasonalDesc: { ar: 'مناخ جبلي بارد نسبياً (تقدير موسمي)', fr: 'Climat montagnard frais (estimation saisonnière)', en: 'Cool mountain climate (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Ifrane_lion_stone.jpg/800px-Ifrane_lion_stone.jpg', caption: 'إفران — وسط المدينة' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Cedar_forest_Ifrane_Morocco.jpg/800px-Cedar_forest_Ifrane_Morocco.jpg', caption: 'غابات الأرز قرب إفران' }
+        ],
+        i18n: {
+            ar: { name: 'إفران', region: 'فاس مكناس', atmosphere: 'جو جبلي نقي ومنعش وسط الأطلس المتوسط مع شوارع منظمة وغابات أرز قريبة.', landmarks: ['وسط مدينة إفران والحدائق', 'غابات الأرز في الأطلس المتوسط', 'البحيرات والمنتزهات الطبيعية القريبة'], tip: 'الطقس أبرد من السواحل؛ خذ ملابس دافئة حتى في الفصول المعتدلة.' },
+            fr: { name: 'Ifrane', region: 'Fès-Meknès', atmosphere: 'Air de montagne pur dans le Moyen Atlas, avec avenues soignées et forêts de cèdres.', landmarks: ['Centre d’Ifrane et parcs', 'Forêts de cèdres du Moyen Atlas', 'Lacs et sites naturels proches'], tip: 'Plus frais que sur la côte ; prévoyez des vêtements chauds.' },
+            en: { name: 'Ifrane', region: 'Fes-Meknes', atmosphere: 'Crisp Middle Atlas highland air with tidy avenues and nearby cedar forests.', landmarks: ['Ifrane Town Center & Parks', 'Middle Atlas Cedar Forests', 'Nearby Lakes & Nature Spots'], tip: 'Cooler than coastal cities; bring warm layers even in mild seasons.' }
+        }
+    },
+    {
+        id: 'benimellal',
+        lat: 32.3373, lon: -6.3498,
+        seasonalTemp: '20°C',
+        seasonalDesc: { ar: 'نسيم جبلي وسهلي (تقدير موسمي)', fr: 'Brise de piémont douce (estimation saisonnière)', en: 'Mild foothill breeze (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Ain_Asserdoun_Beni_Mellal.jpg/800px-Ain_Asserdoun_Beni_Mellal.jpg', caption: 'عين أسردون — بني ملال' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Beni_Mellal_Atlas_view.jpg/800px-Beni_Mellal_Atlas_view.jpg', caption: 'إطلالة الأطلس — بني ملال' }
+        ],
+        i18n: {
+            ar: { name: 'بني ملال وعين أسردون', region: 'بني ملال خنيفرة', atmosphere: 'جو منعش عند سفح الأطلس المتوسط يجمع بين الخضرة والعيون المائية والامتداد السهلي.', landmarks: ['عين أسردون والقصبة المطلة', 'الحدائق والفضاءات الخضراء', 'المرتفعات والينابيع المجاورة'], tip: 'مناسبة للراحة وسط الطبيعة والهواء المنعش؛ احمل حذاءً مريحاً للمشي.' },
+            fr: { name: 'Béni Mellal & Aïn Asserdoun', region: 'Béni Mellal-Khénifra', atmosphere: 'Cadre frais au pied du Moyen Atlas entre sources, jardins et plaines.', landmarks: ['Aïn Asserdoun et kasbah panoramique', 'Jardins et espaces verts', 'Sources et reliefs voisins'], tip: 'Agréable pour la nature et la fraîcheur ; prévoyez de bonnes chaussures.' },
+            en: { name: 'Beni Mellal & Ain Asserdoun', region: 'Beni Mellal-Khenifra', atmosphere: 'Refreshing foothill setting below the Middle Atlas with springs, gardens, and plains.', landmarks: ['Ain Asserdoun & Overlooking Kasbah', 'Parks & Green Spaces', 'Nearby Springs & Hills'], tip: 'Great for nature and fresh air; wear comfortable walking shoes.' }
         }
     },
     {
@@ -114,9 +175,9 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Jemaa_el-Fnaa_Marrakech.jpg/800px-Jemaa_el-Fnaa_Marrakech.jpg', caption: 'ساحة جامع الفنا — مراكش' }
         ],
         i18n: {
-            ar: { name: 'مراكش', region: 'مراكش آسفي', atmosphere: 'جو مشمس حيوي يجمع بين الساحات المفتوحة، الأسواق النابضة، والحدائق.', landmarks: ['ساحة جامع الفنا والمدينة العتيقة', 'مسجد الكتبية', 'الحدائق والمعالم التاريخية'], tip: 'استفسر عن الأسعار مسبقاً واحرص على شرب الماء نهاراً.' },
-            fr: { name: 'Marrakech', region: 'Marrakech-Safi', atmosphere: 'Ambiance ensoleillée et vivante entre places, souks et jardins.', landmarks: ['Place Jemaa el-Fna et médina', 'Mosquée de la Koutoubia', 'Jardins historiques'], tip: 'Vérifiez les tarifs à l’avance et hydratez-vous en journée.' },
-            en: { name: 'Marrakech', region: 'Marrakech-Safi', atmosphere: 'Sunny, lively setting combining open squares, bustling souks, and gardens.', landmarks: ['Jemaa el-Fna Square & Medina', 'Koutoubia Mosque', 'Historic Gardens'], tip: 'Confirm prices upfront and drink water regularly.' }
+            ar: { name: 'مراكش', region: 'مراكش آسفي', atmosphere: 'جو مشمس وحيوي يجمع بين الساحات المفتوحة، الأسواق النابضة بالحياة، والحدائق والقصور.', landmarks: ['ساحة جامع الفنا والمدينة العتيقة', 'صومعة ومسجد الكتبية', 'الحدائق والمعالم التاريخية'], tip: 'اتفق على الأسعار مسبقاً في الأسواق والخدمات، واشرب الماء بانتظام نهاراً.' },
+            fr: { name: 'Marrakech', region: 'Marrakech-Safi', atmosphere: 'Ambiance ensoleillée et animée entre places, souks vivants et jardins.', landmarks: ['Place Jemaa el-Fna et médina', 'Mosquée de la Koutoubia', 'Jardins historiques'], tip: 'Confirmez les tarifs à l’avance et hydratez-vous régulièrement en journée.' },
+            en: { name: 'Marrakech', region: 'Marrakech-Safi', atmosphere: 'Sunny, lively setting blending open squares, active souks, and gardens.', landmarks: ['Jemaa el-Fna Square & Medina', 'Koutoubia Mosque', 'Historic Gardens'], tip: 'Confirm prices upfront and stay hydrated during sunny hours.' }
         }
     },
     {
@@ -129,9 +190,9 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Skala_de_la_Ville_Essaouira.jpg/800px-Skala_de_la_Ville_Essaouira.jpg', caption: 'أسوار الصقالة — الصويرة' }
         ],
         i18n: {
-            ar: { name: 'الصويرة', region: 'مراكش آسفي', atmosphere: 'جو ساحلي منعش على المحيط الأطلسي يتميز بالنسيم البحري والأسوار والميناء.', landmarks: ['ميناء الصويرة والأسوار البحرية', 'المدينة العتيقة والسقالة', 'الشاطئ والواجهة الأطلسية'], tip: 'احمل سترة واقية من الرياح لاحتمال نشاط الرياح الساحلية.' },
-            fr: { name: 'Essaouira', region: 'Marrakech-Safi', atmosphere: 'Ambiance côtière fraîche avec remparts et port atlantique.', landmarks: ['Port et remparts d’Essaouira', 'Médina et Skala', 'Plage atlantique'], tip: 'Prévoyez un coupe-vent selon les conditions maritimes.' },
-            en: { name: 'Essaouira', region: 'Marrakech-Safi', atmosphere: 'Refreshing Atlantic coastal mood with sea breezes, ramparts, and harbor.', landmarks: ['Essaouira Harbor & Ramparts', 'Old Medina & Skala', 'Atlantic Beachfront'], tip: 'Pack a windbreaker in case coastal winds pick up.' }
+            ar: { name: 'الصويرة', region: 'مراكش آسفي', atmosphere: 'جو ساحلي منعش على المحيط الأطلسي يتميز بالنسيم البحري والأسوار والميناء والمدينة العتيقة.', landmarks: ['ميناء الصويرة والأسوار البحرية', 'المدينة العتيقة والسقالة', 'الشاطئ والواجهة الأطلسية'], tip: 'قد تكون الرياح قوية في بعض الأيام؛ يُستحسن حمل سترة واقية من الرياح.' },
+            fr: { name: 'Essaouira', region: 'Marrakech-Safi', atmosphere: 'Ambiance côtière fraîche avec remparts, port et médina face à l’Atlantique.', landmarks: ['Port et remparts d’Essaouira', 'Médina et Skala', 'Plage atlantique'], tip: 'Le vent peut être fort selon les jours ; emportez un coupe-vent.' },
+            en: { name: 'Essaouira', region: 'Marrakech-Safi', atmosphere: 'Refreshing Atlantic coastal mood with sea breezes, ramparts, and harbor.', landmarks: ['Essaouira Harbor & Ramparts', 'Old Medina & Skala', 'Atlantic Beachfront'], tip: 'Winds can pick up on certain days; pack a windbreaker.' }
         }
     },
     {
@@ -144,9 +205,39 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Agadir_Oufella_ruins.jpg/800px-Agadir_Oufella_ruins.jpg', caption: 'أكادير أوفلا' }
         ],
         i18n: {
-            ar: { name: 'أكادير', region: 'سوس ماسة', atmosphere: 'جو ساحلي لطيف مع شاطئ ممتد وممرات بحرية وإطلالات مرتفعة.', landmarks: ['شاطئ أكادير والكورنيش', 'مرتفع أكادير أوفلا', 'الأسواق المحلية والرحلات القريبة'], tip: 'مناسبة للراحة على الساحل مع واقي شمس نهاراً.' },
-            fr: { name: 'Agadir', region: 'Souss-Massa', atmosphere: 'Climat côtier agréable avec longue plage et promenade maritime.', landmarks: ['Plage et corniche d’Agadir', 'Colline d’Agadir Oufella', 'Marchés locaux'], tip: 'Idéale pour la détente ; prévoyez une protection solaire.' },
-            en: { name: 'Agadir', region: 'Souss-Massa', atmosphere: 'Pleasant coastal climate with a wide beach and seafront promenade.', landmarks: ['Agadir Beach & Promenade', 'Agadir Oufella Overlook', 'Local Markets'], tip: 'Great for relaxed coastal stays; bring sun protection.' }
+            ar: { name: 'أكادير', region: 'سوس ماسة', atmosphere: 'جو ساحلي لطيف ومعتدل مع شاطئ ممتد وكورنيش بحري وإطلالة مرتفعة على الخليج.', landmarks: ['شاطئ أكادير والكورنيش', 'مرتفع أكادير أوفلا', 'الأسواق المحلية والرحلات القريبة'], tip: 'مناسبة للاستجمام والأنشطة الساحلية؛ احرص على حماية البشرة من الشمس.' },
+            fr: { name: 'Agadir', region: 'Souss-Massa', atmosphere: 'Climat côtier agréable avec longue plage, promenade et vue sur la baie.', landmarks: ['Plage et corniche d’Agadir', 'Colline d’Agadir Oufella', 'Marchés locaux'], tip: 'Idéale pour la détente en bord de mer ; pensez à la protection solaire.' },
+            en: { name: 'Agadir', region: 'Souss-Massa', atmosphere: 'Pleasant coastal climate with a wide beach, seafront walk, and bay views.', landmarks: ['Agadir Beach & Promenade', 'Agadir Oufella Overlook', 'Local Markets'], tip: 'Great for relaxed coastal stays; bring sun protection.' }
+        }
+    },
+    {
+        id: 'taroudant',
+        lat: 30.4706, lon: -8.8770,
+        seasonalTemp: '22°C',
+        seasonalDesc: { ar: 'دفء سهل سوس (تقدير موسمي)', fr: 'Douceur du Souss (estimation saisonnière)', en: 'Warm Souss valley air (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Taroudant_ramparts_Morocco.jpg/800px-Taroudant_ramparts_Morocco.jpg', caption: 'أسوار تارودانت التاريخية' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Taroudant_medina_gate.jpg/800px-Taroudant_medina_gate.jpg', caption: 'أبواب المدينة — تارودانت' }
+        ],
+        i18n: {
+            ar: { name: 'تارودانت', region: 'سوس ماسة', atmosphere: 'جو هادئ وتقليدي وسط سهل سوس تحيط به الأسوار الترابية وتظهر في الأفق جبال الأطلس.', landmarks: ['الأسوار التاريخية وأبواب تارودانت', 'الساحات والأسواق التقليدية', 'واحات وسهول سوس المحيطة'], tip: 'مناسبة لمحبي الطابع التقليدي والهدوء؛ يُفضل التجوال صباحاً أو قبيل الغروب.' },
+            fr: { name: 'Taroudant', region: 'Souss-Massa', atmosphere: 'Atmosphère traditionnelle et calme dans la plaine du Souss entourée de remparts.', landmarks: ['Remparts historiques et portes', 'Places et souks traditionnels', 'Plaine et oasis du Souss'], tip: 'Idéale pour le calme et le patrimoine ; privilégiez le matin ou la fin d’après-midi.' },
+            en: { name: 'Taroudant', region: 'Souss-Massa', atmosphere: 'Traditional, calm setting in the Souss valley ringed by historic walls.', landmarks: ['Historic Ramparts & Gates', 'Traditional Squares & Souks', 'Surrounding Souss Plains'], tip: 'Great for traditional character and quiet walks; visit in morning or late afternoon.' }
+        }
+    },
+    {
+        id: 'tiznit',
+        lat: 29.6974, lon: -9.7316,
+        seasonalTemp: '21°C',
+        seasonalDesc: { ar: 'مناخ جنوبي معتدل (تقدير موسمي)', fr: 'Climat sudiste doux (estimation saisonnière)', en: 'Mild southern climate (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tiznit_ramparts_Morocco.jpg/800px-Tiznit_ramparts_Morocco.jpg', caption: 'أسوار تيزنيت' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Legzira_arch_Morocco.jpg/800px-Legzira_arch_Morocco.jpg', caption: 'الساحل الأطلسي قرب تيزنيت وسيدي إفني' }
+        ],
+        i18n: {
+            ar: { name: 'تيزنيت وسيدي إفني', region: 'كلميم واد نون / سوس ماسة', atmosphere: 'مزيج بين الطابع الحرفي والأسوار في تيزنيت والنسيم الأطلسي والمنحدرات البحرية قرب سيدي إفني.', landmarks: ['الأسوار والفضاءات التقليدية بتيزنيت', 'الساحل والمنحدرات الأطلسية قرب سيدي إفني', 'المسارات الساحلية الجنوبية'], tip: 'احمل ملابس تناسب النسيم البحري وواقي الشمس عند زيارة السواحل.' },
+            fr: { name: 'Tiznit & Sidi Ifni', region: 'Guelmim-Oued Noun / Souss-Massa', atmosphere: 'Alliance de remparts et d’artisanat à Tiznit et de falaises atlantiques près de Sidi Ifni.', landmarks: ['Remparts et centres traditionnels de Tiznit', 'Littoral et falaises près de Sidi Ifni', 'Routes côtières du sud'], tip: 'Prévoyez protection solaire et coupe-vent sur le littoral.' },
+            en: { name: 'Tiznit & Sidi Ifni', region: 'Guelmim-Oued Noun / Souss-Massa', atmosphere: 'Blend of walled town character in Tiznit and Atlantic bluffs near Sidi Ifni.', landmarks: ['Tiznit Ramparts & Old Quarter', 'Atlantic Coast & Bluffs near Sidi Ifni', 'Southern Coastal Drives'], tip: 'Pack sun protection and a light layer for coastal breezes.' }
         }
     },
     {
@@ -159,9 +250,39 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Taourirt_Kasbah_Ouarzazate.jpg/800px-Taourirt_Kasbah_Ouarzazate.jpg', caption: 'قصبة تاوريرت — ورزازات' }
         ],
         i18n: {
-            ar: { name: 'ورزازات', region: 'درعة تافيلالت', atmosphere: 'جو صحراوي شبه جاف بين جبال الأطلس والجنوب الشرقي مع سماء صافية.', landmarks: ['قصر آيت بن حدو التاريخي', 'قصبة تاوريرت', 'الواحات والمسارات المجاورة'], tip: 'تباين واضح بين النهار والليل؛ احمل واقي شمس وملابس مناسبة.' },
-            fr: { name: 'Ouarzazate', region: 'Drâa-Tafilalet', atmosphere: 'Climat sec et lumineux aux portes du sud-est et de l’Atlas.', landmarks: ['Ksar d’Aït Benhaddou', 'Kasbah de Taourirt', 'Oasis environnantes'], tip: 'Écarts de température jour/nuit ; prévoyez protection solaire.' },
-            en: { name: 'Ouarzazate', region: 'Draa-Tafilalet', atmosphere: 'Dry, bright setting between the Atlas mountains and the southeast.', landmarks: ['Ksar of Ait Benhaddou', 'Taourirt Kasbah', 'Surrounding Oases'], tip: 'Expect day-to-night temperature shifts; pack sun protection.' }
+            ar: { name: 'ورزازات وآيت بن حدو', region: 'درعة تافيلالت', atmosphere: 'جو صحراوي شبه جاف وسماء صافية بين الأطلس والجنوب الشرقي مع قصبات طينية وواحات.', landmarks: ['قصر آيت بن حدو التاريخي', 'قصبة تاوريرت', 'الواحات والمسارات المحيطة'], tip: 'الفرق واضح بين حرارة النهار وبرودة الليل؛ احمل واقي شمس وماءً كافياً.' },
+            fr: { name: 'Ouarzazate & Aït Benhaddou', region: 'Drâa-Tafilalet', atmosphere: 'Climat sec et ciel clair entre l’Atlas et le sud-est, marqué par les kasbahs et oasis.', landmarks: ['Ksar d’Aït Benhaddou', 'Kasbah de Taourirt', 'Oasis et pistes voisines'], tip: 'Écarts jour/nuit marqués ; prévoyez eau et protection solaire.' },
+            en: { name: 'Ouarzazate & Ait Benhaddou', region: 'Draa-Tafilalet', atmosphere: 'Dry, clear-sky setting between the Atlas and southeast with earthen kasbahs and oases.', landmarks: ['Ksar of Ait Benhaddou', 'Taourirt Kasbah', 'Surrounding Oases & Routes'], tip: 'Noticeable day-to-night temperature shifts; carry water and sun protection.' }
+        }
+    },
+    {
+        id: 'tinghir',
+        lat: 31.5147, lon: -5.5328,
+        seasonalTemp: '19°C',
+        seasonalDesc: { ar: 'واحات ومضائق جبلية (تقدير موسمي)', fr: 'Oasis et gorges d’altitude (estimation saisonnière)', en: 'Oases & mountain gorges (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Todra_Gorge_Tinghir_Morocco.jpg/800px-Todra_Gorge_Tinghir_Morocco.jpg', caption: 'مضائق تودغى — تنغير' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Tinghir_oasis_palm_grove.jpg/800px-Tinghir_oasis_palm_grove.jpg', caption: 'واحة النخيل — تنغير' }
+        ],
+        i18n: {
+            ar: { name: 'تنغير ومضائق تودغى', region: 'درعة تافيلالت', atmosphere: 'تباين طبيعي لافت بين واحات النخيل الخضراء والمضائق الصخرية العالية في الأطلس الصغير/الكبير.', landmarks: ['مضائق تودغى', 'واحة تنغير ومسارات المشي', 'القرى والقصبات المجاورة'], tip: 'احمل حذاءً مناسباً للمشي قرب المضائق وواقي شمس أثناء النهار.' },
+            fr: { name: 'Tinghir & Gorges du Todra', region: 'Drâa-Tafilalet', atmosphere: 'Contraste saisissant entre palmeraie verdoyante et hautes parois rocheuses.', landmarks: ['Gorges du Todra', 'Palmeraire de Tinghir et sentiers', 'Villages et kasbahs voisins'], tip: 'Prévoyez de bonnes chaussures pour les gorges et une protection solaire.' },
+            en: { name: 'Tinghir & Todra Gorges', region: 'Draa-Tafilalet', atmosphere: 'Striking contrast between lush palm groves and towering canyon walls.', landmarks: ['Todra Gorges', 'Tinghir Palm Oasis & Trails', 'Nearby Villages & Kasbahs'], tip: 'Wear sturdy shoes near the gorges and pack sun protection.' }
+        }
+    },
+    {
+        id: 'errachidia',
+        lat: 31.9314, lon: -4.4244,
+        seasonalTemp: '21°C',
+        seasonalDesc: { ar: 'مناخ واحي جاف (تقدير موسمي)', fr: 'Climat oasien sec (estimation saisonnière)', en: 'Dry oasis climate (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ziz_Valley_Errachidia_Morocco.jpg/800px-Ziz_Valley_Errachidia_Morocco.jpg', caption: 'وادي زيز — الرشيدية' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Errachidia_oasis_Morocco.jpg/800px-Errachidia_oasis_Morocco.jpg', caption: 'واحات الجنوب الشرقي — الرشيدية' }
+        ],
+        i18n: {
+            ar: { name: 'الرشيدية ووادي زيز', region: 'درعة تافيلالت', atmosphere: 'أجواء صحراوية واحية تبرز فيها بساتين النخيل على ضفاف وادي زيز وسط محيط صخري ورملي.', landmarks: ['وادي زيز والمطلات المطلة على الواحة', 'الواحات والقصور الصحراوية القريبة', 'الطرق المؤدية لتافيلالت ومرزوكة'], tip: 'احمل ماءً إضافياً ونظارات شمسية، وراقب تغير الحرارة بين النهار والليل.' },
+            fr: { name: 'Errachidia & Vallée du Ziz', region: 'Drâa-Tafilalet', atmosphere: 'Ambiance oasienne saharienne marquée par la vallée du Ziz et ses palmeraies.', landmarks: ['Vallée du Ziz et points de vue', 'Oasis et ksours voisins', 'Axes vers le Tafilalet et Merzouga'], tip: 'Emportez de l’eau et des lunettes ; attention aux variations thermiques.' },
+            en: { name: 'Errachidia & Ziz Valley', region: 'Draa-Tafilalet', atmosphere: 'Desert oasis mood defined by Ziz Valley palm groves set against arid terrain.', landmarks: ['Ziz Valley & Oasis Overlooks', 'Nearby Oases & Ksours', 'Routes Toward Tafilalet & Merzouga'], tip: 'Carry extra water and sunglasses; watch day-to-night temperature shifts.' }
         }
     },
     {
@@ -174,9 +295,39 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Merzouga_desert_sunset_Morocco.jpg/800px-Merzouga_desert_sunset_Morocco.jpg', caption: 'غروب الشمس في مرزوكة' }
         ],
         i18n: {
-            ar: { name: 'مرزوكة والصحراء', region: 'درعة تافيلالت', atmosphere: 'أجواء صحراوية هادئة وسط الكثبان الرملية مع سماء ليلية صافية.', landmarks: ['كثبان عرق الشبي', 'مشاهدة الغروب وسماء الليل', 'الواحات والمسارات الصحراوية'], tip: 'احمل ماءً كافياً ونظارات شمسية وملابس دافئة لليل.' },
-            fr: { name: 'Merzouga & Désert', region: 'Drâa-Tafilalet', atmosphere: 'Ambiance désertique calme parmi les dunes et ciel étoilé.', landmarks: ['Dunes de l’Erg Chebbi', 'Couchers de soleil et ciel nocturne', 'Oasis sahariennes'], tip: 'Emportez de l’eau, des lunettes et des vêtements chauds pour la nuit.' },
-            en: { name: 'Merzouga & Desert', region: 'Draa-Tafilalet', atmosphere: 'Quiet desert setting among sand dunes with clear night skies.', landmarks: ['Erg Chebbi Dunes', 'Sunsets & Night Sky', 'Desert Oases'], tip: 'Carry plenty of water, sunglasses, and warm night layers.' }
+            ar: { name: 'مرزوكة وعرق الشبي', region: 'درعة تافيلالت', atmosphere: 'أجواء صحراوية واسعة وهادئة وسط كثبان الرمال الذهبية وسماء ليلية صافية.', landmarks: ['كثبان عرق الشبي', 'مشاهدة الغروب وسماء الليل', 'الواحات والمسارات الصحراوية'], tip: 'احمل ماءً كافياً ونظارات شمسية وملابس دافئة لبرودة الليل في الصحراء.' },
+            fr: { name: 'Merzouga & Erg Chebbi', region: 'Drâa-Tafilalet', atmosphere: 'Ambiance désertique vaste et calme au milieu des dunes et d’un ciel étoilé.', landmarks: ['Dunes de l’Erg Chebbi', 'Couchers de soleil et ciel nocturne', 'Oasis sahariennes'], tip: 'Emportez de l’eau, des lunettes et des vêtements chauds pour la nuit.' },
+            en: { name: 'Merzouga & Erg Chebbi', region: 'Draa-Tafilalet', atmosphere: 'Expansive, calm desert setting amid sand dunes and clear night skies.', landmarks: ['Erg Chebbi Dunes', 'Desert Sunsets & Night Sky', 'Desert Oases'], tip: 'Carry plenty of water, sunglasses, and warm layers for desert nights.' }
+        }
+    },
+    {
+        id: 'zagora',
+        lat: 30.3306, lon: -5.8384,
+        seasonalTemp: '23°C',
+        seasonalDesc: { ar: 'واحة درعة والجنوب الشرقي (تقدير موسمي)', fr: 'Vallée du Drâa ensoleillée (estimation saisonnière)', en: 'Sunny Draa Valley air (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Draa_Valley_Zagora_Morocco.jpg/800px-Draa_Valley_Zagora_Morocco.jpg', caption: 'وادي درعة — زاكورة' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Zagora_palm_grove_Morocco.jpg/800px-Zagora_palm_grove_Morocco.jpg', caption: 'واحة النخيل — زاكورة' }
+        ],
+        i18n: {
+            ar: { name: 'زاكورة ووادي درعة', region: 'درعة تافيلالت', atmosphere: 'جو صحراوي يمتد على طول وادي درعة وواحاته مع مسارات ومساحات مفتوحة نحو الجنوب.', landmarks: ['وادي درعة وواحات النخيل', 'القصور والقرى الترابية القريبة', 'المطلات والمسارات الصحراوية'], tip: 'احرص على شرب الماء وحماية نفسك من الشمس، خاصة في الفترات المشمسة.' },
+            fr: { name: 'Zagora & Vallée du Drâa', region: 'Drâa-Tafilalet', atmosphere: 'Ambiance saharienne le long de la vallée du Drâa et de ses palmeraies.', landmarks: ['Vallée du Drâa et palmeraies', 'Ksours et villages voisins', 'Belvédères et pistes'], tip: 'Hydratez-vous et protégez-vous du soleil pendant les heures chaudes.' },
+            en: { name: 'Zagora & Draa Valley', region: 'Draa-Tafilalet', atmosphere: 'Southern desert setting stretching along the Draa Valley palm groves and open routes.', landmarks: ['Draa Valley & Palm Groves', 'Nearby Ksours & Villages', 'Overlooks & Desert Tracks'], tip: 'Stay hydrated and wear sun protection during bright midday hours.' }
+        }
+    },
+    {
+        id: 'guelmim',
+        lat: 28.9870, lon: -10.0574,
+        seasonalTemp: '22°C',
+        seasonalDesc: { ar: 'مناخ جنوبي جاف ومعتدل (تقدير موسمي)', fr: 'Climat du sud doux et sec (estimation saisonnière)', en: 'Mild dry southern climate (seasonal estimate)' },
+        photos: [
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Guelmim_Morocco_view.jpg/800px-Guelmim_Morocco_view.jpg', caption: 'كلميم — الجنوب المغربي' },
+            { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Southern_Morocco_oasis_road.jpg/800px-Southern_Morocco_oasis_road.jpg', caption: 'طرق الواحات والجنوب — كلميم' }
+        ],
+        i18n: {
+            ar: { name: 'كلميم وباب الصحراء', region: 'كلميم واد نون', atmosphere: 'أجواء جنوبية تربط بين السهول شبه الصحراوية والواحات والقرب من الساحل الأطلسي.', landmarks: ['الفضاءات والساحات الحضرية بكلميم', 'الواحات والمسارات القريبة', 'المحاور الرابطة بالساحل والجنوب'], tip: 'مناسبة كمحطة عبور أو استكشاف للجنوب؛ احمل ماءً وواقي شمس.' },
+            fr: { name: 'Guelmim & Porte du Sahara', region: 'Guelmim-Oued Noun', atmosphere: 'Ambiance du sud reliant plaines semi-arides, oasis et proximité atlantique.', landmarks: ['Places et espaces urbains de Guelmim', 'Oasis et pistes voisines', 'Axes vers la côte et le sud'], tip: 'Pratique comme étape vers le sud ; prévoyez eau et protection solaire.' },
+            en: { name: 'Guelmim & Gateway to the South', region: 'Guelmim-Oued Noun', atmosphere: 'Southern setting linking semi-arid plains, oases, and Atlantic proximity.', landmarks: ['Guelmim Town Squares & Streets', 'Nearby Oases & Routes', 'Links Toward Coast & South'], tip: 'Useful southern stopover; carry water and sun protection.' }
         }
     },
     {
@@ -189,9 +340,9 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Foum_el_Oued_beach_Laayoune.jpg/800px-Foum_el_Oued_beach_Laayoune.jpg', caption: 'ساحل فم الواد قرب العيون' }
         ],
         i18n: {
-            ar: { name: 'العيون', region: 'العيون الساقية الحمراء', atmosphere: 'أجواء صحراوية ساحلية مفتوحة تجمع بين الرحابة العمرانية والقرب من الساحل الأطلسي.', landmarks: ['ساحل فم الواد المجاور', 'الساحات والفضاءات الحضرية بالعيون', 'المسارات الصحراوية المحيطة'], tip: 'احمل واقي شمس وماءً كافياً عند التنقل بين المدينة والساحل.' },
-            fr: { name: 'Laâyoune', region: 'Laâyoune-Sakia El Hamra', atmosphere: 'Atmosphère côtière saharienne ouverte entre larges avenues et littoral.', landmarks: ['Plage de Foum el Oued à proximité', 'Places et espaces urbains', 'Pistes sahariennes voisines'], tip: 'Prévoyez protection solaire et eau lors des déplacements.' },
-            en: { name: 'Laayoune', region: 'Laayoune-Sakia El Hamra', atmosphere: 'Open coastal desert mood combining broad avenues with Atlantic proximity.', landmarks: ['Nearby Foum el Oued Coast', 'City Squares & Boulevards', 'Surrounding Desert Routes'], tip: 'Bring sun protection and water for trips toward the coast.' }
+            ar: { name: 'العيون', region: 'العيون الساقية الحمراء', atmosphere: 'أجواء صحراوية ساحلية مفتوحة تجمع بين الرحابة العمرانية والقرب من المحيط الأطلسي.', landmarks: ['ساحل فم الواد المجاور', 'الساحات والفضاءات الحضرية بالعيون', 'المسارات الصحراوية والساحلية القريبة'], tip: 'احمل واقي شمس وماءً كافياً عند التنقل بين المدينة والساحل.' },
+            fr: { name: 'Laâyoune', region: 'Laâyoune-Sakia El Hamra', atmosphere: 'Atmosphère côtière saharienne ouverte entre larges avenues et littoral atlantique.', landmarks: ['Plage de Foum el Oued à proximité', 'Places et espaces urbains', 'Pistes côtières et sahariennes'], tip: 'Prévoyez protection solaire et eau lors des déplacements.' },
+            en: { name: 'Laayoune', region: 'Laayoune-Sakia El Hamra', atmosphere: 'Open coastal desert setting combining broad avenues with Atlantic proximity.', landmarks: ['Nearby Foum el Oued Coast', 'Town Squares & Boulevards', 'Coastal & Desert Routes'], tip: 'Bring sun protection and water for trips toward the coast.' }
         }
     },
     {
@@ -204,8 +355,8 @@ const CITIES = [
             { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Dakhla_coast_Morocco.jpg/800px-Dakhla_coast_Morocco.jpg', caption: 'الساحل — الداخلة' }
         ],
         i18n: {
-            ar: { name: 'الداخلة', region: 'الداخلة وادي الذهب', atmosphere: 'أجواء هادئة ومفتوحة على شبه جزيرة وخليج بحري مع نسيم أطلسي وأنشطة مائية.', landmarks: ['خليج الداخلة والواجهة البحرية', 'الكثبان القريبة من الساحل', 'مواقع الرياضات والأنشطة البحرية'], tip: 'مناسبة للهدوء والأنشطة البحرية؛ يُنصح بحماية البشرة من الشمس والرياح.' },
-            fr: { name: 'Dakhla', region: 'Dakhla-Oued Ed-Dahab', atmosphere: 'Cadre paisible sur une péninsule et lagune avec brise océanique.', landmarks: ['Lagune et front de mer de Dakhla', 'Dunes près du littoral', 'Spots d’activités nautiques'], tip: 'Idéale pour le calme et les activités nautiques ; protégez-vous du soleil.' },
+            ar: { name: 'الداخلة', region: 'الداخلة وادي الذهب', atmosphere: 'أجواء هادئة ومفتوحة على شبه جزيرة وخليج بحري مع نسيم أطلسي وأنشطة مائية وهدوء طبيعي.', landmarks: ['خليج الداخلة والواجهة البحرية', 'الكثبان القريبة من الساحل', 'مواقع الأنشطة والرياضات البحرية'], tip: 'مناسبة للهدوء والأنشطة البحرية؛ يُنصح بحماية البشرة من الشمس والنسيم البحري.' },
+            fr: { name: 'Dakhla', region: 'Dakhla-Oued Ed-Dahab', atmosphere: 'Cadre paisible sur une péninsule et lagune avec brise océanique et activités nautiques.', landmarks: ['Lagune et front de mer de Dakhla', 'Dunes près du littoral', 'Spots d’activités nautiques'], tip: 'Idéale pour le calme et les sports nautiques ; protégez-vous du soleil.' },
             en: { name: 'Dakhla', region: 'Dakhla-Oued Ed-Dahab', atmosphere: 'Calm, open peninsula and lagoon setting with ocean breezes and water activities.', landmarks: ['Dakhla Lagoon & Waterfront', 'Coastal Dunes Nearby', 'Water Activity Spots'], tip: 'Great for calm stays and water sports; pack sun protection.' }
         }
     }
@@ -256,8 +407,8 @@ const CHECKLIST_ITEMS = {
     ]
 };
 
-const STORAGE_SAVED = 'maroc_atlas_full_saved_v1';
-const STORAGE_CHECK = 'maroc_atlas_full_check_v1';
+const STORAGE_SAVED = 'maroc_atlas_24_saved_v1';
+const STORAGE_CHECK = 'maroc_atlas_24_check_v1';
 
 let currentLang = 'ar';
 let selectedCityId = 'rabat';
@@ -267,14 +418,16 @@ let tileLayerObj = null;
 const markersMap = {};
 const weatherCache = {};
 
-let savedIds = JSON.parse(localStorage.getItem(STORAGE_SAVED) || '["rabat","chefchaouen","marrakech"]');
+let savedIds = JSON.parse(localStorage.getItem(STORAGE_SAVED) || '["rabat","chefchaouen","marrakech","merzouga"]');
 let checkedIndices = JSON.parse(localStorage.getItem(STORAGE_CHECK) || '[]');
 
 function saveState() {
     localStorage.setItem(STORAGE_SAVED, JSON.stringify(savedIds));
     localStorage.setItem(STORAGE_CHECK, JSON.stringify(checkedIndices));
-    document.getElementById('savedBadge').textContent = savedIds.length;
-    document.getElementById('savedCitiesCount').textContent = `${savedIds.length}`;
+    const b1 = document.getElementById('savedBadge');
+    const b2 = document.getElementById('savedCitiesCount');
+    if (b1) b1.textContent = savedIds.length;
+    if (b2) b2.textContent = `${savedIds.length}`;
 }
 
 function applyStaticTexts() {
@@ -284,14 +437,14 @@ function applyStaticTexts() {
     const t = {
         ar: {
             brandTitle: 'خريطة المغرب السياحية • MAROC ATLAS',
-            brandSub: 'خريطة حقيقية • مدن المغرب • الطقس • مخطط الرحلة • 3 لغات',
+            brandSub: '24 مدينة ووجهة • خريطة حقيقية • الطقس • مخطط الرحلة • 3 لغات',
             navMap: 'الخريطة والمدن',
             navPlan: 'مخطط الرحلة والميزانية',
             navGuide: 'الدليل والتجهيزات',
-            mapHeading: 'خريطة المغرب الحقيقية',
+            mapHeading: 'خريطة المغرب الحقيقية (24 وجهة)',
             resetView: 'عرض المغرب',
             layerBtn: isDarkTile ? 'نمط الخريطة: داكن' : 'نمط الخريطة: نهاري',
-            searchPlaceholder: 'ابحث عن مدينة أو جهة...',
+            searchPlaceholder: 'ابحث عن مدينة أو واحة أو جهة...',
             plannerTitle: '🗓️ مخطط الرحلة اليومي',
             plannerDesc: 'أضف المدن من تبويب الخريطة والمدن، ثم حدد عدد الأيام لتوليد برنامج مقترح.',
             daysLabel: 'عدد الأيام',
@@ -310,14 +463,14 @@ function applyStaticTexts() {
         },
         fr: {
             brandTitle: 'Carte Touristique du Maroc • MAROC ATLAS',
-            brandSub: 'Carte réelle • Villes du Maroc • Météo • Itinéraire • 3 langues',
+            brandSub: '24 villes & lieux • Carte réelle • Météo • Itinéraire • 3 langues',
             navMap: 'Carte & Villes',
             navPlan: 'Itinéraire & Budget',
             navGuide: 'Guide & Checklist',
-            mapHeading: 'Carte réelle du Maroc',
+            mapHeading: 'Carte réelle du Maroc (24 lieux)',
             resetView: 'Vue Maroc',
             layerBtn: isDarkTile ? 'Carte : Sombre' : 'Carte : Clair',
-            searchPlaceholder: 'Rechercher une ville ou région...',
+            searchPlaceholder: 'Rechercher une ville, oasis ou région...',
             plannerTitle: '🗓️ Planificateur d’itinéraire',
             plannerDesc: 'Ajoutez des villes depuis la carte puis choisissez la durée pour générer un programme.',
             daysLabel: 'Nombre de jours',
@@ -336,14 +489,14 @@ function applyStaticTexts() {
         },
         en: {
             brandTitle: 'Morocco Travel Map • MAROC ATLAS',
-            brandSub: 'Real Map • Moroccan Cities • Weather • Trip Planner • 3 Languages',
+            brandSub: '24 Cities & Places • Real Map • Weather • Trip Planner • 3 Languages',
             navMap: 'Map & Cities',
             navPlan: 'Trip & Budget',
             navGuide: 'Guide & Checklist',
-            mapHeading: 'Real Map of Morocco',
+            mapHeading: 'Real Map of Morocco (24 Places)',
             resetView: 'Morocco View',
             layerBtn: isDarkTile ? 'Map Style: Dark' : 'Map Style: Light',
-            searchPlaceholder: 'Search a city or region...',
+            searchPlaceholder: 'Search a city, oasis, or region...',
             plannerTitle: '🗓️ Daily Trip Planner',
             plannerDesc: 'Save cities from the Map & Cities tab, then choose trip days for a suggested schedule.',
             daysLabel: 'Trip days',
@@ -435,7 +588,7 @@ function renderPills() {
     CITIES.filter(c => {
         if (!q) return true;
         const { ar, fr, en } = c.i18n;
-        return `${ar.name} ${ar.region} ${fr.name} ${en.name}`.toLowerCase().includes(q);
+        return `${ar.name} ${ar.region} ${ar.landmarks.join(' ')} ${fr.name} ${en.name}`.toLowerCase().includes(q);
     }).forEach(city => {
         const btn = document.createElement('button');
         btn.className = 'city-pill' + (city.id === selectedCityId ? ' active' : '');
@@ -520,9 +673,9 @@ function renderCityDetails() {
     const isSaved = savedIds.includes(city.id);
 
     const labels = {
-        ar: { atm: 'جو المدينة', lm: 'أبرز المعالم', tip: 'نصيحة عملية', saveBtn: isSaved ? '✓ محفوظة في الرحلة' : '+ أضف لمخطط الرحلة', goPlan: 'الذهاب لمخطط الرحلة' },
-        fr: { atm: 'Ambiance de la ville', lm: 'Sites et lieux clés', tip: 'Conseil pratique', saveBtn: isSaved ? '✓ Enregistrée' : '+ Ajouter à l’itinéraire', goPlan: 'Voir l’itinéraire' },
-        en: { atm: 'City Atmosphere', lm: 'Key Landmarks', tip: 'Practical Tip', saveBtn: isSaved ? '✓ Saved in Trip' : '+ Add to Trip Plan', goPlan: 'Open Trip Plan' }
+        ar: { atm: 'جو المدينة والمكان', lm: 'أبرز المعالم والأماكن', tip: 'نصيحة عملية', saveBtn: isSaved ? '✓ محفوظة في الرحلة' : '+ أضف لمخطط الرحلة', goPlan: 'الذهاب لمخطط الرحلة' },
+        fr: { atm: 'Ambiance du lieu', lm: 'Sites et lieux clés', tip: 'Conseil pratique', saveBtn: isSaved ? '✓ Enregistrée' : '+ Ajouter à l’itinéraire', goPlan: 'Voir l’itinéraire' },
+        en: { atm: 'Place Atmosphere', lm: 'Key Landmarks & Spots', tip: 'Practical Tip', saveBtn: isSaved ? '✓ Saved in Trip' : '+ Add to Trip Plan', goPlan: 'Open Trip Plan' }
     }[currentLang];
 
     document.getElementById('cityDetails').innerHTML = `
@@ -561,7 +714,7 @@ function renderCityDetails() {
 
 function renderItinerary() {
     const days = parseInt(document.getElementById('daysSelect').value, 10) || 5;
-    const pool = savedIds.length ? CITIES.filter(c => savedIds.includes(c.id)) : CITIES.slice(0, 3);
+    const pool = savedIds.length ? CITIES.filter(c => savedIds.includes(c.id)) : CITIES.slice(0, 4);
     const listEl = document.getElementById('itineraryList');
     const dayWord = { ar: 'اليوم', fr: 'Jour', en: 'Day' }[currentLang];
 
