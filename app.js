@@ -1,4 +1,3 @@
-
 const CITIES = [
     {
         id: 'tangier',
