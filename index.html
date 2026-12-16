@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خريطة المغرب السياحية • MAROC ATLAS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <div class="brand">
+                <span class="brand-mark">MA</span>
+                <div>
+                    <div class="brand-title">خريطة المغرب السياحية • MAROC ATLAS</div>
+                    <div class="brand-sub">دليل المدن والوجهات • الطقس • 3 لغات</div>
+                </div>
+            </div>
+
+            <div class="lang-switch" role="group" aria-label="Language switcher">
+                <button class="lang-btn active" data-lang="ar">العربية</button>
+                <button class="lang-btn" data-lang="fr">Français</button>
+                <button class="lang-btn" data-lang="en">English</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-grid">
+        <!-- العمود الأول: خريطة المغرب فقط + قائمة المدن -->
+        <section class="card map-panel">
+            <div class="panel-head">
+                <h1 id="mapHeading">خريطة المغرب التفاعلية</h1>
+                <span class="badge" id="cityCountBadge">8 مدن</span>
+            </div>
+
+            <div class="map-frame">
+                <!-- خريطة المغرب فقط (حدود مبسطة واضحة للمملكة المغربية) -->
+                <svg id="moroccoMap" viewBox="0 0 420 500" role="img" aria-label="خريطة المغرب">
+                    <defs>
+                        <linearGradient id="landGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#1e3a5f"></stop>
+                            <stop offset="100%" stop-color="#13243b"></stop>
+                        </linearGradient>
+                    </defs>
+
+                    <text x="28" y="135" class="sea-label">المحيط الأطلسي</text>
+                    <text x="245" y="34" class="sea-label">البحر المتوسط</text>
+
+                    <!-- حدود المغرب -->
+                    <path class="morocco-land" d="
+                        M 185 48
+                        L 265 44
+                        L 295 54
+                        L 278 72
+                        L 242 82
+                        L 225 112
+                        L 255 142
+                        L 272 190
+                        L 245 235
+                        L 215 268
+                        L 175 292
+                        L 132 325
+                        L 92 365
+                        L 52 418
+                        L 24 468
+                        L 45 478
+                        L 88 435
+                        L 135 385
+                        L 175 342
+                        L 208 298
+                        L 182 252
+                        L 158 205
+                        L 168 152
+                        L 155 104
+                        L 170 68
+                        Z
+                    "></path>
+
+                    <!-- نقاط المدن ستُضاف عبر JavaScript -->
+                    <g id="mapPins"></g>
+                </svg>
+            </div>
+
+            <div class="city-pills" id="cityPills"></div>
+        </section>
+
+        <!-- العمود الثاني: تفاصيل المدينة المختارة + الصور + الطقس + الشرح بـ 3 لغات -->
+        <section class="card details-panel" id="cityDetails"></section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
